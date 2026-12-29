@@ -9,9 +9,14 @@ pnpm install
 pnpm dev        # http://localhost:3000
 pnpm build      # output in .output/
 pnpm start      # run the production build
+pnpm resume     # write public/resume.pdf
 pnpm lint
 pnpm typecheck
 ```
+
+## Resume
+
+`public/resume.pdf` is generated. Edit `src/features/resume/lib/resume.ts`, then run `pnpm resume`. `pnpm build` also runs it.
 
 ## Contact form
 
