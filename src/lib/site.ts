@@ -3,6 +3,6 @@ export const SITE = {
   title: "Simon Manzler | Portfolio",
   description:
     "Simon Manzler's portfolio website showcasing his projects and skills. Built with TanStack Start, TailwindCSS, and Shadcn UI.",
-  url: "https://simonmanzler.com",
+  url: "https://www.manzler.dev",
   icon: "/simon-icon.png",
 } as const;
