@@ -5,8 +5,8 @@
     "description": "A local-first journaling app focused on satisfying writing, privacy, and ownership.",
     "longDescription": "Written is a journaling and writing app designed to make typing feel calm, private, and satisfying. The project evolved through several iterations—from early typing practice tools to a focused journaling experience—each version reflecting growth in frontend development, product thinking, and architecture.\n\nThe app is built with a local-first mindset, prioritizing privacy, responsiveness, and offline use.",
     "tags": ["React", "Vite", "Typescript"],
-    "link": "https://written.simonmanzler.com",
-    "github": "https://github.com/smanzler/written",
+    "link": "https://written.manzler.dev",
+    "github": "https://github.com/manzler-dev/written",
     "featured": true,
     "heroAsset": {
       "type": "video",
@@ -239,7 +239,7 @@
     ],
     "link": "https://apps.apple.com/us/app/rep-workout-tracker/id6743640996",
     "isApp": true,
-    "github": "https://github.com/smanzler/workout-tracker",
+    "github": "https://github.com/manzler-dev/workout-tracker",
     "role": "Mobile Developer",
     "timeline": "2024",
     "keyFeatures": [
@@ -733,7 +733,7 @@
         "height": 2
       }
     ],
-    "link": "https://simonmanzler.com",
+    "link": "https://www.manzler.dev",
     "github": "https://github.com/smanzler/portfolio",
     "role": "Frontend Developer & Designer",
     "timeline": "2024",
@@ -1087,8 +1087,8 @@
     "timeline": "November 2025",
     "description": "A visual, interactive tool for tracking materials needed for Minecraft builds.",
     "longDescription": "This web app helps Minecraft players track and manage materials needed for their builds. By parsing text-based lists from YouTube descriptions or other sources, it provides a visual checklist with images from the Minecraft Wiki and interactive progress tracking. Users can save builds locally, mark items as completed, and share builds via a compressed URL with metadata for social sharing.",
-    "github": "https://github.com/smanzler/material-list",
-    "link": "https://mclist.simonmanzler.com",
+    "github": "https://github.com/manzler-dev/material-list",
+    "link": "https://mclist.manzler.dev",
     "tags": ["Next.js", "React", "TypeScript", "Dexie", "Motion", "Lottie"],
     "heroAsset": {
       "type": "video",
